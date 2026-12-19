@@ -49,6 +49,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Explainpaper](https://www.explainpaper.com/) - Upload a paper, highlight confusing text, get an explanation.
 - [SciSpace](https://scispace.com/) - AI chat for scientific PDFs.
 - [Sourcely](https://www.sourcely.net/) - Academic citation finding tool with AI.
+- [PaperFlow](https://paperflow.one/) - Translates text-layer research PDFs into reading views and structured notes with Markdown export through an account-based workflow.
 
 ## SEO and Content Marketing
 
