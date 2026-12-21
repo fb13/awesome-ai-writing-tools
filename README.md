@@ -33,6 +33,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Shy Editor](https://www.shyeditor.com) - A modern AI-assisted writing environment for all types of prose.
 - [GPTLocalhost](https://gptlocalhost.com/demo/) - A local Word Add-in for using local LLM servers in Microsoft Word. Alternative to "Copilot in Word" and completely local.
 - [Nexus AI](https://mynexusai.com/) - A generative AI platform for writing, coding, voiceovers, research, image creation and beyond.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Editing and Proofreading
 
