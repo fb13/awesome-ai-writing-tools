@@ -68,6 +68,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ## Social Media Writing
 
 - [Postwise](https://postwise.ai/) - Write tweets, schedule posts and grow your following using AI.
+- [Sofia](https://www.sofia-post.com/en) - Turns a photo and a short WhatsApp message into editable captions for different social networks.
 
 ## Blog and Long-form Writing
 
