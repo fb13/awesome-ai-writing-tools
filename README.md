@@ -39,6 +39,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Draftly](https://joindraftly.com/) - AI editor that critiques your draft, flags unclear sentences, and gives revision guidance without rewriting your voice.
 - [QuillBot](https://quillbot.com) - AI-powered paraphrasing tool.
 - [DeepL Write](https://www.deepl.com/write) - AI writing tool that improves written communication.
+- [AI Humanizer Online](https://aihumanizeronline.com/) - Web editor for rewriting drafts with tone and strength controls and comparing the revision with the original.
 
 ## Academic and Research Writing
 
