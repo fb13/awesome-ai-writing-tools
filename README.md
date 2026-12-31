@@ -73,6 +73,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 - [Moonbeam](https://www.gomoonbeam.com/) - Better blogs in a fraction of the time.
 - [PulsePost](https://pulsepost.io/) - AI writer that auto-publishes to your own website.
+- [Postbing](https://www.postbing.com/) - Done-for-you auto-blogging that plans, writes, and publishes SEO articles to your site.
 
 ## Niche and Specialized
 
